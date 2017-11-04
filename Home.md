@@ -1,4 +1,3 @@
 TODO
-- varlink_connection_error()
-- validate flags
+- parameters error
 - ONESHOT
